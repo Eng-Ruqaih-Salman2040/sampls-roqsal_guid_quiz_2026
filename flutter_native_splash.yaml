@@ -1,0 +1,27 @@
+flutter_native_splash:
+  color: "#FFFFFF"
+  image:  lib/11_quiz_App/assets/images/app_logo.png #assets/images/app_logo.png
+
+  color_dark: "#FFFFFF"
+  image_dark: assets/images/app_logo.png
+
+  android_12:
+    image: assets/images/app_logo.png
+    color: "#FFFFFF"
+    image_dark: assets/images/app_logo.png
+    color_dark: "#FFFFFF"
+
+
+  color_android: "#FFFFFF"
+  color_dark_android: "#FFFFFF"
+  color_ios: "#FFFFFF"
+  color_dark_ios: "#FFFFFF"
+  image_android: lib/11_quiz_App/assets/images/app_logo.png #assets/images/app_logo.png
+  image_dark_android: lib/11_quiz_App/assets/images/app_logo.png  #assets/images/app_logo.png
+  image_ios: lib/11_quiz_App/assets/images/app_logo.png #assets/images/app_logo.png
+  image_dark_ios: lib/11_quiz_App/assets/images/app_logo.png  #assets/images/app_logo.png
+
+  android_gravity: center
+  ios_content_mode: center
+
+  fullscreen: true

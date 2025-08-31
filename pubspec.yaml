@@ -1,0 +1,153 @@
+name: roqsal_guid_quiz_2026
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_gen: ^5.9.0
+  intl: ^0.19.0
+
+  # UI and Utilities
+  cupertino_icons: ^1.0.6
+  google_fonts: ^4.0.4
+  flutter_svg: ^1.1.6
+  lottie: ^3.1.3
+  percent_indicator: ^4.2.3
+  smooth_page_indicator: ^1.1.0
+  dots_indicator: ^2.0.0
+  fl_chart: ^0.66.0
+  dropdown_button2: ^2.3.9
+  animated_text_kit: ^4.2.2
+  animate_do: ^3.0.2
+  flutter_staggered_grid_view: ^0.4.1
+  loading_animation_widget: ^1.2.0+2
+  fl_score_bar: ^0.2.4
+
+  # State Management
+  bloc: ^8.0.2
+  flutter_bloc: ^8.1.3
+  provider: ^6.0.5
+  flutter_riverpod: ^2.4.10
+  get: ^4.6.5
+  equatable: ^2.0.5
+
+  # Firebase
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.13.1
+  cloud_firestore: ^4.0.1
+  firebase_storage: ^11.6.5
+  google_sign_in: ^6.1.5
+
+  # Data and Networking
+  http: ^1.1.0
+  dio: ^5.3.3
+  retrofit: ^4.0.1
+  json_annotation: ^4.8.1
+  cached_network_image: ^3.3.0
+  shared_preferences: ^2.1.1
+
+  isar:
+    hosted: https://pub.isar-community.dev
+    version: ^3.1.8
+  isar_flutter_libs:
+      hosted: https://pub.isar-community.dev
+      version: ^3.1.8
+  #------------------------------------------
+#  isar:
+#    hosted:
+#      name: isar
+#      url: https://pub.isar-community.dev/
+#    version: ^3.0.0
+#  isar_flutter_libs:
+#    hosted:
+#      name: isar_flutter_libs
+#      url: https://pub.isar-community.dev/
+#    version: ^3.0.0
+
+  # Utilities
+  email_validator: ^2.0.1
+  html_unescape: ^2.0.0
+  html: ^0.15.0
+  url_launcher: ^6.0.12
+  share_plus: ^4.5.3
+  image_picker: ^0.8.6+1
+  flutter_signin_button: ^2.0.0
+  swipe: ^0.0.1
+  sizer: ^2.0.15
+  nb_utils: ^6.1.0
+  internet_connection_checker: ^1.0.0+1
+  connectivity_plus: ^5.0.2
+  pretty_dio_logger: ^1.3.1
+  logger: ^2.4.0
+  injectable: ^2.1.0
+  path_provider: ^2.1.1
+  icons_launcher: ^3.0.0
+  flutter_native_splash: ^2.4.1
+  flare_flutter: ^3.0.2
+  flutter_staggered_animations: ^1.1.1
+  connectivity_plus_web: ^1.2.5
+  flutter_animation_progress_bar: ^2.3.1
+
+
+
+dev_dependencies:
+
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  #build_runner: ^2.4.11
+  #flutter_gen_runner: ^5.9.0
+  injectable_generator: ^2.1.0
+#  isar_generator:
+#    hosted:
+#      name: isar_generator
+#      url: https://pub.isar-community.dev/
+#    version: ^3.0.0
+  isar_generator:
+    hosted: https://pub.isar-community.dev
+    version: ^3.1.8
+  build_runner: ^2.4.11
+  retrofit_generator: ^8.2.1
+  json_serializable: ^6.8.0
+  circular_countdown_timer: ^0.2.3
+
+  #flutter_gen_runner: ^5.9.0  # Updated version
+
+  #dart_style: ^2.3.0  # Add this line
+
+flutter:
+  generate: true
+
+
+  uses-material-design: true
+
+  assets:
+    - lib/2_quiz_App/assets/
+    - lib/6_Dart_Quiz_routs_roq/assets/icons/
+    - lib/7_Dart_Quize_UIroutes_roq/assets/images/
+    - lib/7_Dart_Quize_UIroutes_roq/assets/Files/
+    - lib/5_code-quizzy-master_roq/assets/images/
+    - lib/5_code-quizzy-master_roq/assets/images/topics/
+    - lib/5_code-quizzy-master_roq/assets/images/difficulty/
+    - lib/5_code-quizzy-master_roq/assets/icons/
+    - lib/5_code-quizzy-master_roq/assets/flares/
+    - lib/8_dev_quiz_master_roq/assets/images/
+    - lib/8_dev_quiz_master_roq/assets/database/
+    - lib/9_quiz_App/images/quiz/
+    - lib/9_quiz_App/images/quiz/quiz_logo.jpg
+    - lib/10_quiz_App/assets/quiz.png
+    - lib/10_quiz_App/assets/bc.jpg
+    - lib/10_quiz_App/assets/google.png
+#    - lib/11_quiz_App/assets/animations/
+    - assets/images

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449413250992",
+    "project_id": "roqsalflutterquiz2026",
+    "storage_bucket": "roqsalflutterquiz2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449413250992:android:65eb66d0d86290c2d92075",
+        "android_client_info": {
+          "package_name": "com.example.roqsal_guid_quiz_2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZPWBq-sex8lFCPposJOUMAbQ-ZvC8Q10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
